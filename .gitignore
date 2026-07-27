@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.DS_Store
+
+# React build outputs
+frontend/dist/
+frontend/node_modules/
+
+# Local databases and raw downloads
+libverse.db
+data/raw/
+data/processed/
+backend/app/models/__pycache__/
+backend/app/api/__pycache__/
+backend/app/core/__pycache__/
+backend/app/schemas/__pycache__/
+backend/app/recommendation_engine/__pycache__/
